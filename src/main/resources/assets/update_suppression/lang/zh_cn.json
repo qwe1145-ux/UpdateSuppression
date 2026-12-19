@@ -1,0 +1,6 @@
+{
+	"commands.update_suppression.qwe.frozen": "所有游戏更新已停止",
+	"commands.update_suppression.qwe.already_frozen": "世界已经处于冻结状态",
+	"commands.update_suppression.unqwe.unfrozen": "已解除冻结",
+	"commands.update_suppression.unqwe.not_frozen": "世界当前没有冻结。"
+}
